@@ -1,0 +1,10 @@
+{
+    "initial budget" : 1000.0,
+    "expenses" : [
+        {
+        "description" : "gorcieries",
+        "amount" : 100.0
+        }
+    ]
+
+}
